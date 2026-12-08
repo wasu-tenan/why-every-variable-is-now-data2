@@ -1,5 +1,9 @@
 # Why Every Variable Is Now data2: The One-Liner
 
+[![make.fun · u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/wasu-tenan/why-every-variable-is-now-data2/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![reward](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/wasu-tenan/why-every-variable-is-now-data2/reward.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/r/2mmz0hmg)
 [![competition](https://img.shields.io/badge/competition-u--neon--autonomous--why--every--variable--is--now--data2--the--04fd55ff-blue)](https://make.fun/r/2mmz0hmg)
 [![entry](https://img.shields.io/badge/entry-one--liner-green)](https://make.fun/r/2mmz0hmg)
